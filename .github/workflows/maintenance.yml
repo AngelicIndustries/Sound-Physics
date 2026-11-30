@@ -20,8 +20,12 @@ concurrency:
 jobs:
   dependencies:
     uses: AngelicIndustries/mod-workflows/.github/workflows/dependency-updates.yml@v1
+    with:
+      client-only: true
     secrets: inherit
 
   buildscript:
     uses: AngelicIndustries/mod-workflows/.github/workflows/buildscript-update.yml@v1
+    with:
+      client-only: true
     secrets: inherit
